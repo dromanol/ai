@@ -17,11 +17,14 @@ ia/
 │       ├── knowledge-base/             # GLOBAL cross-project knowledge (recall/save/list)
 │       ├── codex-review/               # second-opinion review via the OpenAI `codex` CLI
 │       └── do/                         # feature-lifecycle orchestrator — WIP, not wired up yet
-└── dd-trace-dotnet/                    # per-project SKILL SOURCE (not a plugin)
-    ├── required-siblings.json          # sibling repos this project's skills need
+├── dd-trace-dotnet/                    # per-project SKILL SOURCE (not a plugin)
+│   ├── required-siblings.json          # sibling repos this project's skills need
+│   └── skills/
+│       ├── project-knowledge/          # dd-trace-dotnet-scoped knowledge base
+│       └── run-system-tests/           # build the Linux tracer package + run system-tests
+└── dd-trace-java/                      # per-project SKILL SOURCE (not a plugin)
     └── skills/
-        ├── project-knowledge/          # dd-trace-dotnet-scoped knowledge base
-        └── run-system-tests/           # build the Linux tracer package + run system-tests
+        └── project-knowledge/          # dd-trace-java-scoped knowledge base
 ```
 
 ## How per-project skills get delivered
